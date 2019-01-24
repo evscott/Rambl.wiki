@@ -29,4 +29,5 @@
 * [Karma](https://karma-runner.github.io/latest/index.html)
 ### QoL
 * [Prettier](https://prettier.io/)
+* [TSLint](https://palantir.github.io/tslint/)
 
