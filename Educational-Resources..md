@@ -9,6 +9,8 @@
 * [Angular + Redux](https://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/)
 ### Credentials
 * [Environment Variables](https://medium.com/the-node-js-collection/making-your-node-js-work-everywhere-with-environment-variables-2da8cdf6e786)
+### Syntax
+* [Linting](https://medium.com/@uistephen/style-guides-for-linting-ecmascript-2015-eslint-common-google-airbnb-6c25fd3dff0)
 
 ## Services
 ### Deployment
