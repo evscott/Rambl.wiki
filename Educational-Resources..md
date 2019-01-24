@@ -23,9 +23,10 @@
 * [AWS-RDS MySQL DB](https://aws.amazon.com/getting-started/tutorials/create-mysql-db/)
 
 ## Modules
-### Angular Redux
+### Core
 * [Express](https://expressjs.com/)
 * [ngrx](https://ngrx.io/)
 * [Karma](https://karma-runner.github.io/latest/index.html)
+### QoL
 * [Prettier](https://prettier.io/)
 
