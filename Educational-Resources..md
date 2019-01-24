@@ -24,5 +24,8 @@
 
 ## Modules
 ### Angular Redux
+* [Express](https://expressjs.com/)
 * [ngrx](https://ngrx.io/)
+* [Karma](https://karma-runner.github.io/latest/index.html)
+* [Prettier](https://prettier.io/)
 
