@@ -2,6 +2,7 @@
 ### Fundamentals
 * [Angular](https://angular.io/guide/quickstart)
 * [Node.js](https://www.w3schools.com/nodejs/nodejs_get_started.asp)
+* [MySQL](https://gist.github.com/hofmannsven/9164408)
 * [Node.js + MySQL](https://www.w3schools.com/nodejs/nodejs_mysql.asp)
 
 ## Design
