@@ -7,7 +7,8 @@
 ## Design
 ### Architecture
 * [Angular+Redux](https://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/)
-
+### Credentials
+* [Environment Variables (.env)](https://medium.com/the-node-js-collection/making-your-node-js-work-everywhere-with-environment-variables-2da8cdf6e786)
 ## Services
 ### Deployment
 * [Angular+Restful-API+Heroku](https://devcenter.heroku.com/articles/mean-apps-restful-api)
