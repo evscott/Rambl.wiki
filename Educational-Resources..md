@@ -1,8 +1,8 @@
 ## Development
 ### Fundamentals
 * [Angular](https://angular.io/guide/quickstart)
-* [Node.JS](https://www.w3schools.com/nodejs/nodejs_get_started.asp)
-* [Node.JS+MySQL](https://www.w3schools.com/nodejs/nodejs_mysql.asp)
+* [Node.js](https://www.w3schools.com/nodejs/nodejs_get_started.asp)
+* [Node.js+MySQL](https://www.w3schools.com/nodejs/nodejs_mysql.asp)
 
 ## Design
 ### Architecture
