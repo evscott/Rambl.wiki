@@ -24,5 +24,5 @@
 
 ## Modules
 ### Angular Redux
-[ngrx](https://ngrx.io/)
+* [ngrx](https://ngrx.io/)
 
