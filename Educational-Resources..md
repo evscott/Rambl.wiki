@@ -7,7 +7,8 @@
 
 ## Design
 ### Architecture
-* [Angular + Redux](https://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/)
+* [Angular + Redux #1](https://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/)
+* [Angular + Redux #2](https://www.pluralsight.com/guides/building-a-redux-application-with-angular-2-part-1)
 * [Angular + Node.js + Express](https://malcoded.com/posts/angular-backend-express)
 ### Credentials
 * [Environment Variables](https://medium.com/the-node-js-collection/making-your-node-js-work-everywhere-with-environment-variables-2da8cdf6e786)
