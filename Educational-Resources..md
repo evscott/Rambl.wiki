@@ -4,6 +4,7 @@
 * [Node.js](https://www.w3schools.com/nodejs/nodejs_get_started.asp)
 * [MySQL](https://gist.github.com/hofmannsven/9164408)
 * [Node.js + MySQL](https://www.w3schools.com/nodejs/nodejs_mysql.asp)
+* [Angular Testing](https://medium.com/frontend-fun/angular-unit-testing-jasmine-karma-step-by-step-e3376d110ab4)
 
 ## Design
 ### Architecture
@@ -27,6 +28,7 @@
 * [Express](https://expressjs.com/)
 * [ngrx](https://ngrx.io/)
 * [Karma](https://karma-runner.github.io/latest/index.html)
+* [Jasmine](https://jasmine.github.io/)
 ### QoL
 * [Prettier](https://prettier.io/)
 * [TSLint](https://palantir.github.io/tslint/)
