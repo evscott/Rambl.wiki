@@ -13,6 +13,7 @@
 ## Services
 ### Deployment
 * [Angular+Restful-API+Heroku](https://devcenter.heroku.com/articles/mean-apps-restful-api)
+* [Heroku+Enviroment Variables](https://devcenter.heroku.com/articles/config-vars)
 ### Database
 * [AWS-RDS MySQL DB](https://aws.amazon.com/getting-started/tutorials/create-mysql-db/)
 
