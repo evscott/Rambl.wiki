@@ -22,3 +22,7 @@
 ### Database
 * [AWS-RDS MySQL DB](https://aws.amazon.com/getting-started/tutorials/create-mysql-db/)
 
+## Modules
+### Angular Redux
+[ngrx](https://ngrx.io/)
+
