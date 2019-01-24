@@ -2,18 +2,18 @@
 ### Fundamentals
 * [Angular](https://angular.io/guide/quickstart)
 * [Node.js](https://www.w3schools.com/nodejs/nodejs_get_started.asp)
-* [Node.js+MySQL](https://www.w3schools.com/nodejs/nodejs_mysql.asp)
+* [Node.js + MySQL](https://www.w3schools.com/nodejs/nodejs_mysql.asp)
 
 ## Design
 ### Architecture
-* [Angular+Redux](https://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/)
+* [Angular + Redux](https://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/)
 ### Credentials
 * [Environment Variables](https://medium.com/the-node-js-collection/making-your-node-js-work-everywhere-with-environment-variables-2da8cdf6e786)
 
 ## Services
 ### Deployment
-* [Angular+Restful-API+Heroku](https://devcenter.heroku.com/articles/mean-apps-restful-api)
-* [Heroku+Enviroment Variables](https://devcenter.heroku.com/articles/config-vars)
+* [Angular + Restful-API + Heroku](https://devcenter.heroku.com/articles/mean-apps-restful-api)
+* [Heroku + Enviroment Variables](https://devcenter.heroku.com/articles/config-vars)
 ### Database
 * [AWS-RDS MySQL DB](https://aws.amazon.com/getting-started/tutorials/create-mysql-db/)
 
