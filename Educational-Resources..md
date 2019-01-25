@@ -35,3 +35,6 @@
 * [Prettier](https://prettier.io/)
 * [TSLint](https://palantir.github.io/tslint/)
 
+## Redux 
+### Actions
+* [Good Action Hygiene with NgRx Mike Ryan](https://www.youtube.com/watch?v=JmnsEvoy-gY)
