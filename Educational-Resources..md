@@ -28,7 +28,7 @@
 * [Express](https://expressjs.com/)
 * [MySQL](https://www.npmjs.com/package/mysql)
 * [Restful](https://www.npmjs.com/package/restful)
-* [ngrx](https://ngrx.io/)
+* [NgRx](https://ngrx.io/)
 * [Karma](https://karma-runner.github.io/latest/index.html)
 * [Jasmine](https://jasmine.github.io/)
 ### QoL
