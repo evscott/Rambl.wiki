@@ -31,6 +31,7 @@
 * [NgRx](https://ngrx.io/)
 * [Karma](https://karma-runner.github.io/latest/index.html)
 * [Jasmine](https://jasmine.github.io/)
+* [auth0](https://auth0.com/blog/angular-2-authentication/)
 ### QoL
 * [Prettier](https://prettier.io/)
 * [TSLint](https://palantir.github.io/tslint/)
