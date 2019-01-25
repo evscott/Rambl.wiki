@@ -35,3 +35,7 @@
 * [Prettier](https://prettier.io/)
 * [TSLint](https://palantir.github.io/tslint/)
 
+## Additional Tutorials
+### Redux
+* [User Authentication](https://mherman.org/blog/authentication-in-angular-with-ngrx/)
+
