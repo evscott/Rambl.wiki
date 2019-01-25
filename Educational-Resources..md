@@ -38,6 +38,7 @@
 ## Redux 
 ### General
 * [Getting Started With Redux](https://egghead.io/courses/getting-started-with-redux)
+* [NgRx Schematics](https://github.com/ngrx/platform/tree/master/docs/schematics)
 ### Actions
 * [Good Action Hygiene with NgRx Mike Ryan](https://www.youtube.com/watch?v=JmnsEvoy-gY)
 ### Selectors
