@@ -37,4 +37,5 @@
 
 ## Redux 
 ### Actions
+* [Getting Started With Redux](https://egghead.io/courses/getting-started-with-redux)
 * [Good Action Hygiene with NgRx Mike Ryan](https://www.youtube.com/watch?v=JmnsEvoy-gY)
