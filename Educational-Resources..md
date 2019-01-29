@@ -36,6 +36,10 @@
 * [Prettier](https://prettier.io/)
 * [TSLint](https://palantir.github.io/tslint/)
 
+## Auth0
+### Auth backend
+* [Auth Backend](https://auth0.com/blog/angular-2-authentication/)
+
 ## Redux 
 ### General
 * [Getting Started With Redux](https://egghead.io/courses/getting-started-with-redux)
