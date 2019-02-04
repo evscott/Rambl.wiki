@@ -34,7 +34,8 @@
 * [Karma](https://karma-runner.github.io/latest/index.html)
 * [Jasmine](https://jasmine.github.io/)
 * [auth0](https://auth0.com/blog/angular-2-authentication/)
-* [Json Web Token](https://jwt.io/introduction/)
+* [Json Web Token 1](https://jwt.io/introduction/)
+* [Json Web Token 2](https://medium.com/@siddharthac6/json-web-token-jwt-the-right-way-of-implementing-with-node-js-65b8915d550e)
 ### QoL
 * [Prettier](https://prettier.io/)
 * [TSLint](https://palantir.github.io/tslint/)
