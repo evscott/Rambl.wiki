@@ -11,6 +11,8 @@
 * [Angular + Redux #1](https://www.pluralsight.com/guides/building-a-redux-application-with-angular-2-part-1)
 * [Angular + Redux #2](https://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/)
 * [Angular + Node.js + Express](https://malcoded.com/posts/angular-backend-express)
+### Authentication
+* [JWT-Node.js](https://medium.com/dev-bits/a-guide-for-adding-jwt-token-based-authentication-to-your-single-page-nodejs-applications-c403f7cf04f4)
 ### Credentials
 * [Environment Variables](https://medium.com/the-node-js-collection/making-your-node-js-work-everywhere-with-environment-variables-2da8cdf6e786)
 ### Syntax
@@ -32,6 +34,7 @@
 * [Karma](https://karma-runner.github.io/latest/index.html)
 * [Jasmine](https://jasmine.github.io/)
 * [auth0](https://auth0.com/blog/angular-2-authentication/)
+* [Json Web Token](https://jwt.io/introduction/)
 ### QoL
 * [Prettier](https://prettier.io/)
 * [TSLint](https://palantir.github.io/tslint/)
