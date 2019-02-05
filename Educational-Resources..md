@@ -5,7 +5,6 @@
 * [MySQL](https://gist.github.com/hofmannsven/9164408)
 * [Node.js + MySQL](https://www.w3schools.com/nodejs/nodejs_mysql.asp)
 * [Angular Testing](https://medium.com/frontend-fun/angular-unit-testing-jasmine-karma-step-by-step-e3376d110ab4)
-
 ## Design
 ### Architecture
 * [Angular + Redux #1](https://www.pluralsight.com/guides/building-a-redux-application-with-angular-2-part-1)
@@ -13,6 +12,7 @@
 * [Angular + Node.js + Express](https://malcoded.com/posts/angular-backend-express)
 ### Authentication
 * [JWT-Node.js](https://medium.com/dev-bits/a-guide-for-adding-jwt-token-based-authentication-to-your-single-page-nodejs-applications-c403f7cf04f4)
+* [JWT Local Storage](https://stackoverflow.com/questions/44133536/is-it-safe-to-store-a-jwt-in-localstorage-with-reactjs)
 ### Credentials
 * [Environment Variables](https://medium.com/the-node-js-collection/making-your-node-js-work-everywhere-with-environment-variables-2da8cdf6e786)
 ### Syntax
