@@ -18,21 +18,6 @@ Get all accommodations pertaining to a user's trip as an array
 * `/user/:uname/trips/:tname/plans`  
 Get all plans pertaining to a user's trip as an array
 
-### Requests for Syncing Purposes
-
-* `/user/:uname/sync`  
-Get the time of the most recent change for a user (allows one to see if out of date)
-* `/user/:uname/sync/:time/trips`  
-Get all trips pertaining to a user since last sync
-* `/user/:uname/sync/:time/trips/:tname/transportation`  
-Get all transportation pertaining to a user's trip since last sync
-* `/user/:uname/sync/:time/trips/:tname/accommodations`  
-Get all accommodations pertaining to a user's trip since last sync
-* `/user/:uname/sync/:time/trips/:tname/plans`  
-Get all plans pertaining to a user's trip since last sync
-
-Note: there are currently no sync methods designed for deleting elements that have been removed from the database.
-
 ## `POST` requests
 
 * `/user/:uname/trips`  
