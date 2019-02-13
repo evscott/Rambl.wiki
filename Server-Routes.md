@@ -28,6 +28,7 @@ Get all transportation pertaining to a user as an array
   * end_time
   * loc
   * loc_end
+  * method
   * dscript
   * priority
   * completed
