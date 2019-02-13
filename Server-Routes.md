@@ -9,7 +9,8 @@ The Angular front-end is able to make the below requests to the Node.js server (
 
 * `/user`  
 Get the information pertaining to a single user
-  * name
+  * f_name
+  * l_name
   * email
   * password
   * date_created
